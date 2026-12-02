@@ -1,0 +1,11 @@
+.Hero {
+  margin: 10rem;
+}
+.Hero > h1 {
+  font-size: 3rem;
+  color: blue;
+}
+.Hero > h2 {
+  font-size: 2rem;
+  color: white;
+}
